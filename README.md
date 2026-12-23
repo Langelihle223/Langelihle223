@@ -5,7 +5,7 @@ Diploma in ICT: Application Development & User Support
 Based in South Africa | Open to Relocation
 
 ## About Me
-I am an ICT student focused on Application Development and User Support. I am building practical projects in web development, databases, and IT support while looking for junior opportunities.
+I am an ICT graduate from the University of Mpumalanga, having completed my Diploma in ICT and currently awaiting graduation. I'm passionate about Application Development, Web Development, Database Management and User Support. I enjoy building practical digital solutions and continuously developing my technical skills through personal and academic projects.
 
 ## Skills
 - Languages: HTML, CSS, JavaScript, C#
